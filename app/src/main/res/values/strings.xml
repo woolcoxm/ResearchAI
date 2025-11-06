@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ResearchAI</string>
+    <string name="welcome_message">Welcome to ResearchAI</string>
+    <string name="home_screen_title">ResearchAI Home</string>
+</resources>
